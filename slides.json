@@ -1,44 +1,78 @@
+<<<<<<< HEAD
 [
   {
     "src": "images/iceland.jpg",
     "url": "https://www.bluelagoon.com",
     "location": "Blue Lagoon",
     "caption": "Geothermal spa surrounded by volcanic landscapes"
+=======
+
+
+ [
+  {
+    "src": "images/iceland.jpg",
+    "url": "https://www.bluelagoon.com",
+    "caption": "Blue Lagoon, Iceland"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/japan.jpg",
     "url": "https://kyoto.travel/en",
+<<<<<<< HEAD
     "location": "Kyoto",
     "caption": "Ancient temples and traditional streets"
+=======
+    "caption": "Kyoto Temples, Japan"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/banff.jpg",
     "url": "https://www.banfflakelouise.com",
+<<<<<<< HEAD
     "location": "Banff National Park",
     "caption": "Glacier lakes and Rocky Mountain scenery"
+=======
+    "caption": "Banff National Park, Canada"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/amalfi.jpg",
     "url": "https://www.italia.it/en/campania/amalfi-coast",
+<<<<<<< HEAD
     "location": "Amalfi Coast",
     "caption": "Cliffside villages overlooking the Mediterranean"
+=======
+    "caption": "Amalfi Coast, Italy"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/peru.jpg",
     "url": "https://www.peru.travel/en/what-to-do/machu-picchu",
+<<<<<<< HEAD
     "location": "Machu Picchu",
     "caption": "Ancient Incan city in the Andes"
+=======
+    "caption": "Machu Picchu, Peru"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/morocco.jpg",
     "url": "https://visitmarrakech.com",
+<<<<<<< HEAD
     "location": "Marrakech",
     "caption": "Colorful souks and historic markets"
+=======
+    "caption": "Marrakech Markets, Morocco"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   },
   {
     "src": "images/hawaii.jpg",
     "url": "https://www.gohawaii.com/",
+<<<<<<< HEAD
     "location": "Hawaii",
     "caption": "Volcanic islands and tropical beaches"
+=======
+    "caption": "Hawaii Island"
+>>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
   }
 ]
