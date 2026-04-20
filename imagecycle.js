@@ -66,7 +66,6 @@ const cycle = () => {
     if (isPaused) return;
 
     const currentSlide = slides[bnrCntr];
-<<<<<<< HEAD
 
     const img = $('slide_image');
     const location = $('location_name');
@@ -77,21 +76,10 @@ const cycle = () => {
     location.textContent = currentSlide.location;
     caption.textContent = currentSlide.caption;
 
-=======
-    const img = $('slide_image');
-
-    img.src = currentSlide.src;
-
-    // reset animation
->>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
     img.classList.remove("fade-in");
     void img.offsetWidth;
     img.classList.add("fade-in");
 
-<<<<<<< HEAD
-=======
-    // click event
->>>>>>> 24b0a3c2fab773375b617c8f60bd41b97c2bee84
     img.onclick = () => openOffsetWindow(currentSlide.url);
 
     bnrCntr = (bnrCntr + 1) % slides.length;
